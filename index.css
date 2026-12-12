@@ -1,0 +1,93 @@
+:root {
+  --color-main: #527553;
+  --color-border: #dadada;
+  --color-table-header: #ededed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  font-weight: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: "Kedebideri", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--color-main);
+  font-size: 2rem;
+  margin-block-end: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-block-end: 1rem;
+  line-height: 2rem;
+}
+
+article p {
+  font-size: 0.875rem;
+}
+
+table {
+  width: 100%;
+  font-size: 0.875rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+  text-align: start;
+  padding: 0.5rem;
+}
+
+th:last-child,
+td:last-child {
+  border-right: none;
+}
+
+th {
+  background-color: var(--color-table-header);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.collapse {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+
+.arrow {
+  transition: all ease-in-out 200ms;
+}
+
+.active .arrow {
+  transform: rotate(180deg);
+}
+
+.content {
+  display: none;
+  overflow: hidden;
+  margin-block-end: 1rem;
+}
+
+.neutral {
+  margin-block-end: 1rem;
+}
